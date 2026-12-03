@@ -18,13 +18,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
-
       - uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -35,10 +28,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # snk runs in Docker as root, so it goes after the steps that create dist/ as the runner user
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+
       - name: Collect graphs
         run: |
-          mkdir -p dist/3d
-          cp profile-3d-contrib/*.svg dist/3d/
+          sudo mkdir -p dist/3d
+          sudo cp profile-3d-contrib/*.svg dist/3d/
           ls -R dist
 
       - uses: crazy-max/ghaction-github-pages@v5
