@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230" role="img" aria-label="Timeline: 2019 Computer Science at Addis Ababa University; 2022 A2SV program; 2024 team lead at A2SV; 2024 to 2025 climate analytics, US remote; 2025 ed-tech, US remote.">
+<defs><linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="120" x2="1080" y1="0" y2="0"><stop offset="0" stop-color="#6d5ce8"/><stop offset="1" stop-color="#1a7f37"/></linearGradient></defs>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+  .yr{font:700 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#6d5ce8;letter-spacing:.04em}
+  .tt{font-size:20px;font-weight:700;fill:#1f2328}
+  .sb{font-size:15px;fill:#59636e}
+  .line{stroke-dasharray:960;stroke-dashoffset:960;animation:draw 1.6s .2s cubic-bezier(.4,0,.2,1) forwards}
+  .node{opacity:0;animation:pop .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}.line{stroke-dashoffset:0}.node{opacity:1}}
+</style>
+<rect width="1280" height="230" rx="18" fill="#ffffff"/>
+<line x1="120" y1="92" x2="1080" y2="92" stroke="#d1d9e0" stroke-width="3" stroke-linecap="round"/>
+<line class="line" x1="120" y1="92" x2="1080" y2="92" stroke="url(#ln)" stroke-width="3" stroke-linecap="round"/>
+<g class="node" style="animation-delay:0.35s">
+  <circle cx="120" cy="92" r="14" fill="#6d5ce8" fill-opacity="0.16"/>
+  <circle cx="120" cy="92" r="7" fill="#6d5ce8"/>
+  <text x="120" y="58" text-anchor="middle" class="yr">2019</text>
+  <text x="120" y="142" text-anchor="middle" class="tt">Computer Science</text>
+  <text x="120" y="168" text-anchor="middle" class="sb">B.Sc., Addis Ababa</text>
+  <text x="120" y="189" text-anchor="middle" class="sb">University</text>
+</g><g class="node" style="animation-delay:0.63s">
+  <circle cx="360" cy="92" r="14" fill="#6d5ce8" fill-opacity="0.16"/>
+  <circle cx="360" cy="92" r="7" fill="#6d5ce8"/>
+  <text x="360" y="58" text-anchor="middle" class="yr">2022</text>
+  <text x="360" y="142" text-anchor="middle" class="tt">A2SV program</text>
+  <text x="360" y="168" text-anchor="middle" class="sb">Google-backed, 1,000+</text>
+  <text x="360" y="189" text-anchor="middle" class="sb">algorithm problems</text>
+</g><g class="node" style="animation-delay:0.91s">
+  <circle cx="600" cy="92" r="14" fill="#6d5ce8" fill-opacity="0.16"/>
+  <circle cx="600" cy="92" r="7" fill="#6d5ce8"/>
+  <text x="600" y="58" text-anchor="middle" class="yr">2024</text>
+  <text x="600" y="142" text-anchor="middle" class="tt">Team lead, A2SV</text>
+  <text x="600" y="168" text-anchor="middle" class="sb">Led 10+ developers,</text>
+  <text x="600" y="189" text-anchor="middle" class="sb">shipped Flutter apps</text>
+</g><g class="node" style="animation-delay:1.19s">
+  <circle cx="840" cy="92" r="14" fill="#6d5ce8" fill-opacity="0.16"/>
+  <circle cx="840" cy="92" r="7" fill="#6d5ce8"/>
+  <text x="840" y="58" text-anchor="middle" class="yr">2024–25</text>
+  <text x="840" y="142" text-anchor="middle" class="tt">Climate analytics</text>
+  <text x="840" y="168" text-anchor="middle" class="sb">Decarbonization module,</text>
+  <text x="840" y="189" text-anchor="middle" class="sb">US company, remote</text>
+</g><g class="node" style="animation-delay:1.47s">
+  <circle cx="1080" cy="92" r="14" fill="#6d5ce8" fill-opacity="0.16"/>
+  <circle cx="1080" cy="92" r="7" fill="#1a7f37"/>
+  <text x="1080" y="58" text-anchor="middle" class="yr">2025</text>
+  <text x="1080" y="142" text-anchor="middle" class="tt">Ed-tech</text>
+  <text x="1080" y="168" text-anchor="middle" class="sb">Curriculum tools in</text>
+  <text x="1080" y="189" text-anchor="middle" class="sb">Next.js, US, remote</text>
+</g>
+</svg>

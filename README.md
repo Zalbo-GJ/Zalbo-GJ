@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Hi, I'm Zalbo. Full-stack developer with a frontend focus, based in Addis Ababa and working remotely." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Hi, I'm Zalbo. Full-stack developer with a frontend focus, based in Addis Ababa and working remotely." width="100%">
 </picture>
 
 <p align="center"><b>Full-stack developer (frontend focus) building React / Next.js web apps and Flutter mobile apps.</b><br>
@@ -12,7 +12,17 @@ Open to remote frontend, full-stack and mobile roles. The quickest way to reach 
   <a href="https://leetcode.com/u/zalbo/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
+</picture>
+
 ## About me
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="Timeline: 2019 Computer Science at Addis Ababa University; 2022 A2SV; 2024 team lead at A2SV; 2024–25 climate analytics, remote; 2025 ed-tech, remote." width="100%">
+</picture>
 
 I like turning messy requirements into interfaces people actually enjoy using.
 
@@ -25,6 +35,22 @@ I like turning messy requirements into interfaces people actually enjoy using.
 ## Featured projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ember-oak.jpg" alt="Ember &amp; Oak storefront home page">
+      <h3>Ember &amp; Oak</h3>
+      Full-stack coffee store: instant faceted filters, wishlist, subscriptions you can skip or pause, and Stripe checkout with prices re-checked on the server.
+      <br><br>
+      <code>Next.js 15</code> <code>Django REST</code> <code>Stripe</code> <code>GSAP</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/pack-it-up.jpg" alt="Pack It Up home and bundles screens">
+      <h3>Pack It Up</h3>
+      Packing app: reusable bundles, trips with weather-aware suggestions, reminders before you leave, and home screen widgets.
+      <br><br>
+      <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://watchwise-rho.vercel.app"><img src="assets/watchwise.jpg" alt="Watchwise"></a>
@@ -125,11 +151,21 @@ I like turning messy requirements into interfaces people actually enjoy using.
   <img src="https://skillicons.dev/icons?i=docker,git,githubactions,jest,vercel" alt="Docker, Git, GitHub Actions, Jest, Vercel">
 </p>
 
-## Activity
+## GitHub in motion
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/pacman-contribution-graph-dark.svg">
+  <img src="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/pacman-contribution-graph.svg" alt="Pac-Man eating the contribution graph" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/3d/profile-night-rainbow.svg">
+  <img src="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/3d/profile-green-animate.svg" alt="3D contribution calendar with stats" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/stats-dark.svg">
+  <img src="assets/generated/stats-light.svg" alt="GitHub stats: contributions in the last year, public repositories and most used languages" width="100%">
 </picture>
 
 #### Recently on GitHub
@@ -137,4 +173,4 @@ I like turning messy requirements into interfaces people actually enjoy using.
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<sub>The snake and the activity list update automatically through GitHub Actions in this repo.</sub>
+<sub>The snake, Pac-Man, 3D graph, stats card and activity list update automatically through GitHub Actions in this repo.</sub>

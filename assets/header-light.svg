@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Hi, I'm Zalbo. Full-stack developer with a frontend focus.">
+<defs>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+  <linearGradient id="name" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#6d5ce8"/><stop offset="0.5" stop-color="#1a7f37"/><stop offset="1" stop-color="#6d5ce8"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0;-1 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0000000d"/></pattern>
+  <radialGradient id="fade" cx="0.72" cy="0.5" r="0.6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gridmask"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+  <clipPath id="frame"><rect width="1280" height="400" rx="18"/></clipPath>
+</defs>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}
+  .kicker{font:600 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:.16em;fill:#59636e}
+  .hi{font-size:84px;font-weight:800;letter-spacing:-2.5px}
+  .role{font-size:27px;fill:#59636e;opacity:0;animation:role 16s infinite}
+  .num{font-size:30px;font-weight:800;letter-spacing:-.5px}
+  .lab{font:500 12px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#59636e;text-transform:uppercase;letter-spacing:.06em}
+  .card{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+  .o1{animation:d1 16s ease-in-out infinite} .o2{animation:d2 19s ease-in-out infinite}
+  .pulse{transform-origin:79px 117px;animation:pulse 2.4s ease-out infinite}
+  @keyframes role{0%{opacity:0;transform:translateY(14px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-14px)}}
+  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,50px)}}
+  @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(70px,-40px)}}
+  @keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}.role{opacity:0}.r0{opacity:1}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="400" fill="#ffffff"/>
+  <circle class="o1" cx="930" cy="40" r="230" fill="#6d5ce8" opacity="0.22" filter="url(#blur)"/>
+  <circle class="o2" cx="1180" cy="380" r="200" fill="#1a7f37" opacity="0.18" filter="url(#blur)"/>
+  <rect width="1280" height="400" fill="url(#grid)" mask="url(#gridmask)"/>
+  <circle class="pulse" cx="79" cy="117" r="5" fill="#1a7f37"/>
+  <circle cx="79" cy="117" r="5" fill="#1a7f37"/>
+  <text x="96" y="122" class="kicker">ADDIS ABABA · WORKS REMOTELY</text>
+  <text x="68" y="214" class="hi">Hi, I'm <tspan fill="url(#name)">Zalbo</tspan></text>
+  <text class="role r0" x="72" y="262" style="animation-delay:0s">I build fast React and Next.js web apps.</text>
+<text class="role r1" x="72" y="262" style="animation-delay:4s">I ship Flutter apps for iOS and Android.</text>
+<text class="role r2" x="72" y="262" style="animation-delay:8s">I turn messy requirements into clean UIs.</text>
+<text class="role r3" x="72" y="262" style="animation-delay:12s">I've led a team of 10+ developers.</text>
+  <text x="72" y="318" style="font:500 16px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#59636e">Full-stack · frontend focus · React · Next.js · Flutter</text>
+  <g class="card" style="animation-delay:0.25s">
+  <rect x="800" y="92" width="196" height="100" rx="14" fill="#f6f8fa" fill-opacity="0.82" stroke="#d1d9e0"/>
+  <text x="820" y="136" class="num">80%+</text>
+  <text x="820" y="160" class="lab">clients use a</text>
+  <text x="820" y="178" class="lab">module I built</text>
+</g><g class="card" style="animation-delay:0.37s">
+  <rect x="1012" y="92" width="196" height="100" rx="14" fill="#f6f8fa" fill-opacity="0.82" stroke="#d1d9e0"/>
+  <text x="1032" y="136" class="num">10+</text>
+  <text x="1032" y="160" class="lab">developers</text>
+  <text x="1032" y="178" class="lab">led at A2SV</text>
+</g><g class="card" style="animation-delay:0.49s">
+  <rect x="800" y="208" width="196" height="100" rx="14" fill="#f6f8fa" fill-opacity="0.82" stroke="#d1d9e0"/>
+  <text x="820" y="252" class="num">1,000+</text>
+  <text x="820" y="276" class="lab">algorithm</text>
+  <text x="820" y="294" class="lab">problems solved</text>
+</g><g class="card" style="animation-delay:0.61s">
+  <rect x="1012" y="208" width="196" height="100" rx="14" fill="#f6f8fa" fill-opacity="0.82" stroke="#d1d9e0"/>
+  <text x="1032" y="252" class="num">$2,000</text>
+  <text x="1032" y="276" class="lab">hackathon prize</text>
+  <text x="1032" y="294" class="lab">for RideShare</text>
+</g>
+</g>
+</svg>
