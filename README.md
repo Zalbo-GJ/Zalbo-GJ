@@ -1,27 +1,140 @@
-[![MasterHead](https://camo.githubusercontent.com/c04834991bd724271632b1aa569fd5ae9564b2c12fdea274f8d577695c8f835d/68747470733a2f2f6d656469612e67726170686173736574732e636f6d2f694f48566b775a4a53524f4f394c616670486958)]
-<h1 align="center">Hi 👋, I'm Zalbowossn Gizaw Jagema (aka Zalbo)</h1>
-<h3 align="center">A passionate Full-stack developer who gravitate more towards Front-end</h3>
-<img align="right" width="400" src="https://media.tenor.com/3mmwliVa8lAAAAAd/programming-software.gif" alt="Code"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Hi, I'm Zalbo. Full-stack developer with a frontend focus, based in Addis Ababa and working remotely." width="100%">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zalbo-gj&label=Profile%20views&color=0e75b6&style=flat" alt="zalbo-gj" /> </p>
+<p align="center"><b>Full-stack developer (frontend focus) building React / Next.js web apps and Flutter mobile apps.</b><br>
+Open to remote frontend, full-stack and mobile roles. The quickest way to reach me is <a href="mailto:zjagema@gmail.com">email</a>.</p>
 
-<!--- 👨‍💻 All of my projects are available at [https://my-portfolio-tau-liard-84.vercel.app/](https://my-portfolio-tau-liard-84.vercel.app/) -->
-
-- 💬 Ask me about **React, Flutter, Nodejs**
-
-- 📫 How to reach me **zjagema@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/zalbowossn-j" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/zalbowossn-j" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/zalbo/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/zalbo/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/zalbowossn-j"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:zjagema@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/zalbo/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## About me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=zalbo-gj&show_icons=true&locale=en&layout=compact" alt="zalbo-gj" /></p>
+I like turning messy requirements into interfaces people actually enjoy using.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=zalbo-gj&show_icons=true&locale=en" alt="zalbo-gj" /></p>
+- 🌍 I've worked remotely with US-based companies on climate analytics and education tools.
+- 📊 **2024–25:** built a decarbonization module in React that **80%+ of a climate platform's active clients** use to track Scope 1–3 emissions.
+- 👥 **2024:** led a team of **10+ developers** at A2SV and mentored juniors through code reviews.
+- ⚡ **2026:** rebuilt an architecture firm's site in Next.js and cut its LCP from **6.67s to 1.38s**.
+- 🏆 Won a **$2,000 hackathon prize** with my team for RideShare, and solved **1,000+** competitive programming problems.
 
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zalbo-gj&" alt="zalbo-gj" /></p> -->
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://watchwise-rho.vercel.app"><img src="assets/watchwise.jpg" alt="Watchwise"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/watchwise">Watchwise</a></h3>
+      Movie and TV gallery. "Pick for me" turns up to 5 titles you liked into 10 picks, each with a reason, and a watch tracker syncs across devices.
+      <br><br>
+      <code>React</code> <code>Firebase</code> <code>TMDB</code>
+      <br><br>
+      <a href="https://watchwise-rho.vercel.app">Live demo</a> · <a href="https://github.com/Zalbo-GJ/watchwise">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Zalbo-GJ/queueless"><img src="assets/queueless.jpg" alt="QueueLess"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/queueless">QueueLess</a></h3>
+      Live queues for walk-in services. Customers get a predicted wait and a "leave home at" time, with push and SMS alerts.
+      <br><br>
+      <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>React</code>
+      <br><br>
+      <a href="https://github.com/Zalbo-GJ/queueless">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://paper-plane-architecture.vercel.app"><img src="assets/paper-plane.jpg" alt="Paper Plane Architecture"></a>
+      <h3><a href="https://paper-plane-architecture.vercel.app">Paper Plane Architecture</a></h3>
+      Portfolio and case-study site for an architecture firm, showing 60+ projects. LCP went from 6.67s to 1.38s and layout shift to 0.
+      <br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
+      <br><br>
+      <a href="https://paper-plane-architecture.vercel.app">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Zalbo-GJ/yalla-gai-rider"><img src="assets/yalla-gai-rider.jpg" alt="Yalla Gai Rider"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/yalla-gai-rider">Yalla Gai</a></h3>
+      Ride-hailing product: a rider app and a supervisor app (plus a private driver app), built with clean architecture and BLoC.
+      <br><br>
+      <code>Flutter</code> <code>BLoC</code> <code>Google Maps</code>
+      <br><br>
+      <a href="https://github.com/Zalbo-GJ/yalla-gai-rider">Rider app</a> · <a href="https://github.com/Zalbo-GJ/yalla-gai-supervisor">Supervisor app</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Zalbo-GJ/RideShare"><img src="assets/rideshare.jpg" alt="RideShare"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/RideShare">RideShare</a> 🏆</h3>
+      Passenger and driver apps that match people going the same way. Won a $2,000 hackathon prize.
+      <br><br>
+      <code>Flutter</code> <code>BLoC</code> <code>Firebase</code> <code>CI</code>
+      <br><br>
+      <a href="https://github.com/Zalbo-GJ/RideShare">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ts-corporate-pi.vercel.app"><img src="assets/ts-corporate.jpg" alt="TS Corporate"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/TS-Corporate">TS Corporate</a></h3>
+      Website for a group with 3 businesses (consulting, farming, import/export), with a page for each plus about, projects and partners.
+      <br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
+      <br><br>
+      <a href="https://ts-corporate-pi.vercel.app">Live site</a> · <a href="https://github.com/Zalbo-GJ/TS-Corporate">Code</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| [React Movie App](https://github.com/Zalbo-GJ/React_Movie_App) | Browse and search movies and TV shows | React, TMDB | [Live](https://react-movie-app-phi-eight.vercel.app) |
+| [Organization Tree](https://github.com/Zalbo-GJ/Esterox-test-assignment) | Interactive org chart editor | React, TypeScript, D3 | |
+| [Pin Generator](https://github.com/Zalbo-GJ/Composer-test) | Create and schedule Pinterest pins | React, Tailwind | [Live](https://composer-test-six.vercel.app) |
+| [PincoPanco](https://github.com/Zalbo-GJ/Migrate-StyleComponent-to-Tailwind) | Landing page migrated from styled-components to Tailwind | React, Tailwind | [Live](https://migrate-stylecomponent-to-tailwind.vercel.app) |
+| [Mitane](https://github.com/Zalbo-GJ/Mitane) | Spice shop app with two interchangeable backends | Flutter, Spring Boot, .NET | |
+| [Tibeb Painting Sale](https://github.com/Zalbo-GJ/Tebeb-Painting-Sale) | Art marketplace backend as two microservices | Spring Boot, MongoDB | |
+| [Telegram Ride Bot](https://github.com/Zalbo-GJ/Telegram-Ride-Bot) | Ride-hailing inside Telegram | Python, aiogram | |
+| [MERN Login App](https://github.com/Zalbo-GJ/MERN-Login-App) | Register and log in, full stack | React, Express, MongoDB | |
+| [The Midland](https://github.com/Zalbo-GJ/The_Midland) | Resort hotel website with bookings | PHP, MySQL | |
+| [Competitive Programming](https://github.com/Zalbo-GJ/Competitive-programming) | 496 LeetCode solutions | Python | |
+
+</details>
+
+## Tech stack
+
+<p>
+  <b>Frontend</b><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,figma" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Figma">
+</p>
+<p>
+  <b>Mobile</b><br>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin" alt="Flutter, Dart, SwiftUI, Kotlin">
+</p>
+<p>
+  <b>Backend and data</b><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,graphql,postgres,mongodb" alt="Node.js, Express, Python, FastAPI, Django, GraphQL, PostgreSQL, MongoDB">
+</p>
+<p>
+  <b>Tools</b><br>
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,jest,vercel" alt="Docker, Git, GitHub Actions, Jest, Vercel">
+</p>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Zalbo-GJ/Zalbo-GJ/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
+</picture>
+
+#### Recently on GitHub
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>The snake and the activity list update automatically through GitHub Actions in this repo.</sub>
