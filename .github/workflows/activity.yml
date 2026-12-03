@@ -14,9 +14,16 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: jamesgeorge007/github-activity-readme@master
+      - name: Update activity list
+        run: python .github/scripts/activity.py
         env:
+          GH_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "Update recent activity"
-          MAX_LINES: 5
+          MAX_LINES: "5"
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update recent activity"
+          git push
