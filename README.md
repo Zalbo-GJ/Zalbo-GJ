@@ -37,22 +37,6 @@ I like turning messy requirements into interfaces people actually enjoy using.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/ember-oak.jpg" alt="Ember &amp; Oak storefront home page">
-      <h3>Ember &amp; Oak</h3>
-      Full-stack coffee store: instant faceted filters, wishlist, subscriptions you can skip or pause, and Stripe checkout with prices re-checked on the server.
-      <br><br>
-      <code>Next.js 15</code> <code>Django REST</code> <code>Stripe</code> <code>GSAP</code>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/pack-it-up.jpg" alt="Pack It Up home and bundles screens">
-      <h3>Pack It Up</h3>
-      Packing app: reusable bundles, trips with weather-aware suggestions, reminders before you leave, and home screen widgets.
-      <br><br>
-      <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://watchwise-rho.vercel.app"><img src="assets/watchwise.jpg" alt="Watchwise"></a>
       <h3><a href="https://github.com/Zalbo-GJ/watchwise">Watchwise</a></h3>
       Movie and TV gallery. "Pick for me" turns up to 5 titles you liked into 10 picks, each with a reason, and a watch tracker syncs across devices.
@@ -73,14 +57,21 @@ I like turning messy requirements into interfaces people actually enjoy using.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://paper-plane-architecture.vercel.app"><img src="assets/paper-plane.jpg" alt="Paper Plane Architecture"></a>
-      <h3><a href="https://paper-plane-architecture.vercel.app">Paper Plane Architecture</a></h3>
-      Portfolio and case-study site for an architecture firm, showing 60+ projects. LCP went from 6.67s to 1.38s and layout shift to 0.
+      <img src="assets/pack-it-up.jpg" alt="Pack It Up home and bundles screens">
+      <h3>Pack It Up</h3>
+      Packing app: reusable bundles, trips with weather-aware suggestions, reminders before you leave, and home screen widgets.
       <br><br>
-      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
-      <br><br>
-      <a href="https://paper-plane-architecture.vercel.app">Live site</a>
+      <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
     </td>
+    <td width="50%" valign="top">
+      <img src="assets/ember-oak.jpg" alt="Ember &amp; Oak storefront home page">
+      <h3>Ember &amp; Oak</h3>
+      Full-stack coffee store: instant faceted filters, wishlist, subscriptions you can skip or pause, and Stripe checkout with prices re-checked on the server.
+      <br><br>
+      <code>Next.js 15</code> <code>Django REST</code> <code>Stripe</code> <code>GSAP</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Zalbo-GJ/yalla-gai-rider"><img src="assets/yalla-gai-rider.jpg" alt="Yalla Gai Rider"></a>
       <h3><a href="https://github.com/Zalbo-GJ/yalla-gai-rider">Yalla Gai</a></h3>
@@ -89,6 +80,15 @@ I like turning messy requirements into interfaces people actually enjoy using.
       <code>Flutter</code> <code>BLoC</code> <code>Google Maps</code>
       <br><br>
       <a href="https://github.com/Zalbo-GJ/yalla-gai-rider">Rider app</a> · <a href="https://github.com/Zalbo-GJ/yalla-gai-supervisor">Supervisor app</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://paper-plane-architecture.vercel.app"><img src="assets/paper-plane.jpg" alt="Paper Plane Architecture"></a>
+      <h3><a href="https://paper-plane-architecture.vercel.app">Paper Plane Architecture</a></h3>
+      Portfolio and case-study site for an architecture firm, showing 60+ projects. LCP went from 6.67s to 1.38s and layout shift to 0.
+      <br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
+      <br><br>
+      <a href="https://paper-plane-architecture.vercel.app">Live site</a>
     </td>
   </tr>
   <tr>
