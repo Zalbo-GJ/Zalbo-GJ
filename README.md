@@ -57,18 +57,22 @@ I like turning messy requirements into interfaces people actually enjoy using.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/pack-it-up.jpg" alt="Pack It Up home and bundles screens">
-      <h3>Pack It Up</h3>
+      <a href="https://github.com/Zalbo-GJ/Pack-It-Up"><img src="assets/pack-it-up.jpg" alt="Pack It Up home and bundles screens"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/Pack-It-Up">Pack It Up</a></h3>
       Packing app: reusable bundles, trips with weather-aware suggestions, reminders before you leave, and home screen widgets.
       <br><br>
       <code>React Native</code> <code>Expo</code> <code>TypeScript</code>
+      <br><br>
+      <a href="https://github.com/Zalbo-GJ/Pack-It-Up">Code</a>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/ember-oak.jpg" alt="Ember &amp; Oak storefront home page">
-      <h3>Ember &amp; Oak</h3>
+      <a href="https://github.com/Zalbo-GJ/Ember-Oak"><img src="assets/ember-oak.jpg" alt="Ember &amp; Oak storefront home page"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/Ember-Oak">Ember &amp; Oak</a></h3>
       Full-stack coffee store: instant faceted filters, wishlist, subscriptions you can skip or pause, and Stripe checkout with prices re-checked on the server.
       <br><br>
       <code>Next.js 15</code> <code>Django REST</code> <code>Stripe</code> <code>GSAP</code>
+      <br><br>
+      <a href="https://github.com/Zalbo-GJ/Ember-Oak">Code</a>
     </td>
   </tr>
   <tr>
