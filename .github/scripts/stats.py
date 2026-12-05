@@ -7,7 +7,7 @@ import collections, json, os, urllib.request
 
 USER = os.environ["GH_USER"]
 OUT = "assets/generated"
-SKIP_LANGS = {"C++", "CMake", "C", "Objective-C", "Swift", "Ruby", "Batchfile", "Shell", "PowerShell",
+SKIP_LANGS = {"HTML", "C++", "CMake", "C", "Objective-C", "Swift", "Ruby", "Batchfile", "Shell", "PowerShell",
               "Dockerfile", "Makefile", "Procfile", "Mako", "Jinja", "Kotlin", "Cython"}
 QUERY = """query($login:String!){user(login:$login){createdAt
   contributionsCollection{contributionCalendar{totalContributions}}
