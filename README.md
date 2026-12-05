@@ -86,13 +86,13 @@ I like turning messy requirements into interfaces people actually enjoy using.
       <a href="https://github.com/Zalbo-GJ/yalla-gai-rider">Rider app</a> · <a href="https://github.com/Zalbo-GJ/yalla-gai-supervisor">Supervisor app</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://paper-plane-architecture.vercel.app"><img src="assets/paper-plane.jpg" alt="Paper Plane Architecture"></a>
-      <h3><a href="https://paper-plane-architecture.vercel.app">Paper Plane Architecture</a></h3>
+      <a href="https://paperplanearch.com"><img src="assets/paper-plane.jpg" alt="Paper Plane Architecture"></a>
+      <h3><a href="https://github.com/Zalbo-GJ/paper-plane-architecture">Paper Plane Architecture</a></h3>
       Portfolio and case-study site for an architecture firm, showing 60+ projects. LCP went from 6.67s to 1.38s and layout shift to 0.
       <br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
       <br><br>
-      <a href="https://paper-plane-architecture.vercel.app">Live site</a>
+      <a href="https://paperplanearch.com">Live site</a> · <a href="https://github.com/Zalbo-GJ/paper-plane-architecture">Code</a>
     </td>
   </tr>
   <tr>
