@@ -175,11 +175,11 @@ I like turning messy requirements into interfaces people actually enjoy using.
 #### Recently on GitHub
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 1 commit to [queueless](https://github.com/Zalbo-GJ/queueless)
-2. 🔨 Pushed 1 commit to [TS-Corporate](https://github.com/Zalbo-GJ/TS-Corporate)
-3. 🔨 Pushed 1 commit to [Flutter-ToDo-App](https://github.com/Zalbo-GJ/Flutter-ToDo-App)
-4. 🔨 Pushed 1 commit to [Migrate-StyleComponent-to-Tailwind](https://github.com/Zalbo-GJ/Migrate-StyleComponent-to-Tailwind)
-5. 🔨 Pushed 1 commit to [yalla-gai-rider](https://github.com/Zalbo-GJ/yalla-gai-rider)
+1. 🔨 Pushed 1 commit to [Google-Translate-Python-Script](https://github.com/Zalbo-GJ/Google-Translate-Python-Script)
+2. 🔨 Pushed 1 commit to [The_Midland](https://github.com/Zalbo-GJ/The_Midland)
+3. 🔨 Pushed 1 commit to [Flutter-sample-project](https://github.com/Zalbo-GJ/Flutter-sample-project)
+4. 🔨 Pushed 1 commit to [RideShare](https://github.com/Zalbo-GJ/RideShare)
+5. 🔨 Pushed 1 commit to [Telegram-Ride-Bot](https://github.com/Zalbo-GJ/Telegram-Ride-Bot)
 <!--END_SECTION:activity-->
 
 <sub>The snake, Pac-Man, 3D graph, stats card and activity list update automatically through GitHub Actions in this repo.</sub>
