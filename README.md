@@ -175,11 +175,11 @@ I like turning messy requirements into interfaces people actually enjoy using.
 #### Recently on GitHub
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed 1 commit to [queueless](https://github.com/Zalbo-GJ/queueless)
-2. 🔨 Pushed 1 commit to [yalla-gai-rider](https://github.com/Zalbo-GJ/yalla-gai-rider)
-3. 🔨 Pushed 1 commit to [My-Portfolio](https://github.com/Zalbo-GJ/My-Portfolio)
-4. 🔨 Pushed 1 commit to [Tebeb-Painting-Sale](https://github.com/Zalbo-GJ/Tebeb-Painting-Sale)
-5. 🔨 Pushed 1 commit to [React_Movie_App](https://github.com/Zalbo-GJ/React_Movie_App)
+1. 🔨 Pushed 1 commit to [Mitane](https://github.com/Zalbo-GJ/Mitane)
+2. 🔨 Pushed 1 commit to [paper-plane-architecture](https://github.com/Zalbo-GJ/paper-plane-architecture)
+3. 🔨 Pushed 1 commit to [queueless](https://github.com/Zalbo-GJ/queueless)
+4. 🔨 Pushed 1 commit to [yalla-gai-rider](https://github.com/Zalbo-GJ/yalla-gai-rider)
+5. 🔨 Pushed 1 commit to [My-Portfolio](https://github.com/Zalbo-GJ/My-Portfolio)
 <!--END_SECTION:activity-->
 
 <sub>The snake, Pac-Man, 3D graph, stats card and activity list update automatically through GitHub Actions in this repo.</sub>
